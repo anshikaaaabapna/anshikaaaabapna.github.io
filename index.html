@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<title>Anshika Bapna | Portfolio</title>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+	<link href="https://fonts.googleapis.com/css?family=Poppins:100,200,300,400,500,600,700,800,900" rel="stylesheet">
+
+	<link rel="stylesheet" href="css/open-iconic-bootstrap.min.css">
+	<link rel="stylesheet" href="css/animate.css">
+	<link rel="stylesheet" href="css/owl.carousel.min.css">
+	<link rel="stylesheet" href="css/owl.theme.default.min.css">
+	<link rel="stylesheet" href="css/magnific-popup.css">
+	<link rel="stylesheet" href="css/aos.css">
+	<link rel="stylesheet" href="css/ionicons.min.css">
+	<link rel="stylesheet" href="css/flaticon.css">
+	<link rel="stylesheet" href="css/icomoon.css">
+	<link rel="stylesheet" href="css/style.css">
+
+	<style>
+		#typing-animation {
+			font-size: 30px;
+			font-weight: bold;
+			color: #fff;
+			white-space: nowrap;
+			overflow: hidden;
+		}
+
+		.skill-mf .progress {
+			margin: .5rem 0 1.2rem 0;
+			height: .7rem;
+			border-radius: 0;
+		}
+
+		.skill-mf .progress .progress-bar {
+			height: .7rem;
+			background-color: #ffbd39;
+		}
+
+		.zoom-effect {
+			overflow: hidden;
+			transition: transform 0.3s ease-out;
+		}
+
+		.zoom-effect:hover {
+			transform: scale(1.1);
+		}
+	</style>
+</head>
+
+<body data-spy="scroll" data-target=".site-navbar-target" data-offset="300">
+
+	<!-- NAVBAR -->
+	<nav class="navbar navbar-expand-lg navbar-dark ftco_navbar ftco-navbar-light site-navbar-target" id="ftco-navbar">
+		<div class="container">
+			<a class="navbar-brand" href="index.html">Anshika Bapna</a>
+			<button class="navbar-toggler js-fh5co-nav-toggle fh5co-nav-toggle" type="button" data-toggle="collapse"
+				data-target="#ftco-nav">
+				<span class="oi oi-menu"></span> Menu
+			</button>
+
+			<div class="collapse navbar-collapse" id="ftco-nav">
+				<ul class="navbar-nav nav ml-auto">
+					<li class="nav-item"><a href="#home-section" class="nav-link"><span>Home</span></a></li>
+					<li class="nav-item"><a href="#about-section" class="nav-link"><span>About</span></a></li>
+					<li class="nav-item"><a href="#project-section" class="nav-link"><span>Projects</span></a></li>
+					<li class="nav-item"><a href="#experience-section" class="nav-link"><span>Experience</span></a></li>
+					<li class="nav-item"><a href="#contact-section" class="nav-link"><span>Contact</span></a></li>
+				</ul>
+			</div>
+		</div>
+	</nav>
+
+	<!-- HERO -->
+	<section id="home-section" class="hero">
+		<div class="home-slider owl-carousel">
+			<div class="slider-item">
+				<div class="overlay"></div>
+				<div class="container">
+					<div class="row d-md-flex no-gutters slider-text align-items-end justify-content-end">
+						<div class="one-third js-fullheight order-md-last img"
+							style="background-image:url(images/anshika1.jpg);">
+							<div class="overlay"></div>
+						</div>
+
+						<div class="one-forth d-flex align-items-center ftco-animate">
+							<div class="text">
+								<span class="subheading">Hello!</span>
+								<h1 class="mb-4 mt-3">I'm <span>Anshika Bapna</span></h1>
+								<span id="typing-animation"></span>
+
+								<script>
+									const typingAnimationElement = document.getElementById('typing-animation');
+									const typingTexts = [
+										'Data Scientist  ',
+										'Computer Science Graduate  ',
+										'Machine Learning Enthusiast  '
+									];
+									let textIndex = 0;
+									let charIndex = 0;
+
+									function typeText() {
+										if (charIndex < typingTexts[textIndex].length) {
+											typingAnimationElement.textContent += typingTexts[textIndex].charAt(charIndex);
+											charIndex++;
+											setTimeout(typeText, 120);
+										} else {
+											setTimeout(eraseText, 1500);
+										}
+									}
+
+									function eraseText() {
+										if (charIndex > 0) {
+											typingAnimationElement.textContent =
+												typingTexts[textIndex].substring(0, charIndex - 1);
+											charIndex--;
+											setTimeout(eraseText, 80);
+										} else {
+											textIndex = (textIndex + 1) % typingTexts.length;
+											setTimeout(typeText, 300);
+										}
+									}
+
+									typeText();
+								</script>
+
+								<br><br>
+								<h2>Data Scientist</h2>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<!-- ABOUT -->
+	<section class="ftco-about ftco-section ftco-no-pb" id="about-section">
+		<div class="container">
+			<div class="row d-flex align-items-stretch">
+				<div class="col-md-6 col-lg-5 d-flex">
+					<div class="img-about d-flex align-items-stretch">
+						<div class="overlay">
+							<div class="row">
+								<div class="col-sm-6 col-md-5">
+									<img src="images/anshika.jpg" class="img-fluid rounded">
+								</div>
+								<div class="col-sm-6 col-md-7">
+									<p><strong>Name:</strong> Anshika Bapna</p>
+									<p><strong>Role:</strong> Data Scientist / Web Developer Intern</p>
+									<p><strong>Experience:</strong> 3 Months</p>
+									<p><strong>Location:</strong> Udaipur, Rajasthan, India</p>
+								</div>
+							</div>
+
+							<div class="skill-mf mt-4">
+								<h5>Skills</h5>
+
+								<span>Python</span>
+								<div class="progress">
+									<div class="progress-bar" style="width:90%"></div>
+								</div>
+
+								<span>SQL</span>
+								<div class="progress">
+									<div class="progress-bar" style="width:90%"></div>
+								</div>
+
+								<span>Machine Learning</span>
+								<div class="progress">
+									<div class="progress-bar" style="width:85%"></div>
+								</div>
+
+								<span>Data Analysis & Visualization</span>
+								<div class="progress">
+									<div class="progress-bar" style="width:85%"></div>
+								</div>
+
+								<span>React.js & Frontend</span>
+								<div class="progress">
+									<div class="progress-bar" style="width:75%"></div>
+								</div>
+
+							</div>
+						</div>
+					</div>
+				</div>
+
+				<div class="col-md-6 col-lg-7 pl-lg-5 pb-5">
+					<h2>About Me</h2>
+					<p>
+						Motivated and detail-oriented Computer Science graduate (B.Tech, 2024) with strong
+						foundational knowledge in Data Science, Machine Learning and Statistics.
+						Certified in Data Science from PW Skills and experienced in building real-world
+						machine learning projects.
+						Proficient in Python, SQL, Pandas, NumPy and Scikit-learn with supporting experience
+						in frontend development using React.js.
+					</p>
+
+					<ul class="about-info mt-4">
+						<li><strong>Profile:</strong> Data Science</li>
+						<li><strong>Education:</strong> B.Tech in Computer Science</li>
+						<li><strong>Languages:</strong> English, Hindi</li>
+						<li><strong>Other Skills:</strong> Statistics, Git, GitHub, React.js</li>
+						<li><strong>Interests:</strong> Data Analysis, Learning New Technologies</li>
+					</ul>
+
+					<p class="mt-4">
+						<a href="anshika-bapna-resume.pdf" class="btn btn-primary" download>Download Resume</a>
+					</p>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<!-- PROJECTS -->
+	<section class="ftco-section" id="project-section">
+		<div class="container">
+			<div class="text-center mb-5">
+				<h2>Projects</h2>
+				<p>Highlighted academic and real-world projects</p>
+			</div>
+
+			<div class="row d-flex">
+
+				<div class="col-md-4 d-flex ftco-animate">
+					<div class="blog-entry">
+						<div class="text">
+							<h4>Customer Categorization System</h4>
+							<p>
+								Built an end-to-end machine learning pipeline using Python, Pandas and
+								Scikit-learn to categorize customers based on demographic and transaction data.
+								Performed preprocessing, feature engineering, clustering and trained a
+								Random Forest model to predict customer segments for targeted marketing.
+							</p>
+						</div>
+					</div>
+				</div>
+
+				<div class="col-md-4 d-flex ftco-animate">
+					<div class="blog-entry">
+						<div class="text">
+							<h4>Phishing Email Classification</h4>
+							<p>
+								Implemented a machine learning based text classification pipeline to identify
+								phishing emails using NLP techniques and supervised learning models.
+							</p>
+						</div>
+					</div>
+				</div>
+
+				<div class="col-md-4 d-flex ftco-animate">
+					<div class="blog-entry">
+						<div class="text">
+							<h4>Data Analysis & Visualization Projects</h4>
+							<p>
+								Performed exploratory data analysis and visualization using Pandas,
+								Matplotlib and Seaborn to derive business insights and trends.
+							</p>
+						</div>
+					</div>
+				</div>
+
+			</div>
+		</div>
+	</section>
+
+	<!-- EXPERIENCE -->
+	<section class="ftco-section" id="experience-section">
+		<div class="container">
+			<div class="text-center mb-5">
+				<h2>Experience</h2>
+			</div>
+
+			<div class="row justify-content-center">
+				<div class="col-md-10">
+
+					<h4>Web Developer Intern – Regal Outsource Pvt. Ltd.</h4>
+					<p>Aug 2023 – Nov 2023 | Udaipur, India</p>
+
+					<ul>
+						<li>Developed and maintained 5+ responsive web pages using HTML, CSS, JavaScript and React.js.
+						</li>
+						<li>Built 3 mini-projects using reusable React components and basic state management.</li>
+						<li>Collaborated with a team of developers using Git and GitHub.</li>
+						<li>Improved page load performance by around 20% through frontend optimization.</li>
+						<li>Reduced reported frontend bugs by 25% by debugging and UI fixes.</li>
+					</ul>
+
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<!-- CONTACT -->
+	<section class="ftco-section contact-section" id="contact-section">
+		<div class="container">
+			<div class="text-center mb-5">
+				<h2>Contact Me</h2>
+			</div>
+
+			<div class="row d-flex">
+
+				<div class="col-md-3 text-center">
+					<p><strong>Location</strong><br>Udaipur, Rajasthan, India</p>
+				</div>
+
+				<div class="col-md-3 text-center">
+					<p><strong>Phone</strong><br><a href="tel:+919351623237">+91 9351623237</a></p>
+				</div>
+
+				<div class="col-md-3 text-center">
+					<p><strong>Email</strong><br><a href="mailto:anshikabapna4@gmail.com">anshikabapna4@gmail.com</a>
+					</p>
+				</div>
+
+				<div class="col-md-3 text-center">
+					<p><strong>Links</strong><br>
+						<a href="https://www.linkedin.com/in/anshikabapna/" target="_blank">LinkedIn</a><br>
+						<a href="https://github.com/anshikaaaabapna" target="_blank">GitHub</a>
+					</p>
+				</div>
+
+			</div>
+		</div>
+	</section>
+
+	<!-- FOOTER -->
+	<footer class="ftco-footer ftco-section">
+		<div class="container text-center">
+			<p>
+				Copyright ©
+				<script>document.write(new Date().getFullYear());</script>
+				Anshika Bapna
+			</p>
+		</div>
+	</footer>
+
+	<!-- JS -->
+	<script src="js/jquery.min.js"></script>
+	<script src="js/jquery-migrate-3.0.1.min.js"></script>
+	<script src="js/popper.min.js"></script>
+	<script src="js/bootstrap.min.js"></script>
+	<script src="js/jquery.easing.1.3.js"></script>
+	<script src="js/jquery.waypoints.min.js"></script>
+	<script src="js/jquery.stellar.min.js"></script>
+	<script src="js/owl.carousel.min.js"></script>
+	<script src="js/jquery.magnific-popup.min.js"></script>
+	<script src="js/aos.js"></script>
+	<script src="js/jquery.animateNumber.min.js"></script>
+	<script src="js/scrollax.min.js"></script>
+	<script src="js/main.js"></script>
+
+</body>
+
+</html>
